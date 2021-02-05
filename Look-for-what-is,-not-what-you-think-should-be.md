@@ -4,8 +4,9 @@ Practicing this method centers around playtesting. I play the game, and try my b
 
 A good method for adhering to the player's perspective is to adopt the agile development concept of user stories. This means writing tasks from the perspective of the user in a way that demonstrates the value of a given feature or change for the user. For example, a task a developer might write could be: "Add an ammo property to the UIManager." This has no clear direct value for players. On the other hand, a task phrased "As a player, I want to know how much ammo I have," has clear value for players. It may seem like these two tasks result in equivalent impacts on the player experience, they are just reworded. And that may be the case in this example. But the key is to consider if an actual player would actually ask for this feature. Maybe players don't want to run out of ammo to begin with, not merely know how much ammo they have, and adding the ammo system is just something the designer thought of since other games have it. In our ethos, we would not add an ammo system unless players come up with a story that requires it. For example:
 
-As a player, I want a reason to use my other weapons.
-As a player, I want a more challenging or strategic experience.
+* As a player, I want a reason to use my other weapons.
+* As a player, I want a more challenging or strategic experience.
+
 Once I see stories like that I might think about adding limitations to ammo.
 
 One possible result of this process is that the game you make, the game that players want, is not the game that you originally foresaw. To adopt this methodology you must be OK with that result and be willing to compromise a design vision in pursuit of creating a fulfilling player experience. This may not always make sense in every context. I would argue that in contexts where an artistic, educational, or political message is the goal, designers can't always defer to what players want. But if the context is simply creating an entertaining game, it's hard to argue against delivering what players want. This forefronts the importance of starting a project with some type of manifesto or artist's statement. I can justify diverging from what players want if delivering that would compromise the central premise of the project.
