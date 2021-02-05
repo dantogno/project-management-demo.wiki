@@ -1,4 +1,4 @@
-The project board feature is used to track progress during a sprint.
+The [project board](https://docs.github.com/en/rest/reference/projects) feature is used to track progress during a sprint.
 
 1. You can start with the automated kanban template.
 1. Create a column on the far left for user stories. Populate this column with the user stories that you plan to tackle this sprint. This should be guided by what's in your milestone.
