@@ -1,4 +1,6 @@
-Welcome to the project-management-demo wiki! Please find explanations of concepts in the pages indexed to the right 👉.
+Welcome to the project-management-demo wiki! 
+
+Please find explanations of concepts in the pages indexed automatically on the right sidebar 👉.
 
 # Use case for the GitHub wiki feature
 
