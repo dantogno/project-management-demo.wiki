@@ -16,5 +16,28 @@ Due to the problems with clones and shovelware that caused the [video game crash
 
 ![Nintendo seal of quality](https://images.nintendolife.com/441bb1ef35c52/gallery-24273-245-304007.original.jpg)
 
+# Logging bugs
+
+Bugs should be logged in an issue tracker (like on GitHub!). Most importantly, you must describe the issue clearly and briefly. Bugs should follow a specific structure, documented below. Every studio or publisher may use a slightly different structure. It's important to follow the structure closely to make issues easier to process for producers and developers.
+
+Here is an example: https://github.com/dantogno/project-management-demo/issues/
+
+- **Severity -** Use [labels](https://docs.github.com/en/github/managing-your-work-on-github/managing-labels#:~:text=1%20On%20GitHub,%20navigate%20to%20the%20main%20page,name%20to%20associate%20it%20with%20the%20selected%20items) to categorize the severity of bugs and what release they were found in. I recommend color coordinating the bug labels so that all bugs share a color.
+   - **A:** highest priority progression stoppers
+   - **B:** a defect that negatively affects most players a great deal.
+
+- **Release -** Use labels that correspond to the release the bug was found in. Again, I recommend color coordinating the release labels so that all release labels share a color and all releases share a color.
+
+- **Title -** Describe the part of the game that the bug happens in and a brief description of it in the issue title.
+
+- **Steps to reproduce -** ("repro steps") If I can't reproduce the problem, I can't fix it! Include essential relevant info such as what branch, what scene to play, and what the player must do to observe the problem. Be sure to consider things like starting from the title screen or any other step that may be required to reproduce the issue.
+
+- **Results -**  If I follow these repro steps, this is what I will observe (the incorrect behavior).
+
+- **Expected results -** Explain the correct behavior that should occur if I follow the repro steps and the game is working properly.
+
+## Screenshot or it didn't happen
+
+If there is _any_ ambiguity about how to reproduce the bug, include a screenshot or video. This is essential, a picture is worth a thousand words.
 
 
