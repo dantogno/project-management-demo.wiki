@@ -35,6 +35,7 @@ Here is an example: https://github.com/dantogno/project-management-demo/issues/
 - **Results -**  If I follow these repro steps, this is what I will observe (the incorrect behavior).
 
 - **Expected results -** Explain the correct behavior that should occur if I follow the repro steps and the game is working properly.
+   - Avoid telling developers how to fix the game! Just describe the problem and what you think is supposed to happen instead, **from aplayer's perspective.** Avoid tech jargon.
 
 ## Screenshot or it didn't happen
 
