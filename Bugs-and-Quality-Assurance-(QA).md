@@ -16,3 +16,5 @@ Due to the problems with clones and shovelware that caused the [video game crash
 
 ![Nintendo seal of quality](https://images.nintendolife.com/441bb1ef35c52/gallery-24273-245-304007.original.jpg)
 
+
+
