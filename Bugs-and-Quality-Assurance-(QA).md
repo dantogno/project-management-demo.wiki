@@ -20,7 +20,7 @@ Due to the problems with clones and shovelware that caused the [video game crash
 
 Bugs should be logged in an issue tracker (like on GitHub!). Most importantly, you must describe the issue clearly and briefly. Bugs should follow a specific structure, documented below. Every studio or publisher may use a slightly different structure. It's important to follow the structure closely to make issues easier to process for producers and developers.
 
-Here is an example: https://github.com/dantogno/project-management-demo/issues/
+Here is an example: https://github.com/dantogno/project-management-demo/issues/6
 
 - **Severity -** Use [labels](https://docs.github.com/en/github/managing-your-work-on-github/managing-labels#:~:text=1%20On%20GitHub,%20navigate%20to%20the%20main%20page,name%20to%20associate%20it%20with%20the%20selected%20items) to categorize the severity of bugs and what release they were found in. I recommend color coordinating the bug labels so that all bugs share a color.
    - **A:** highest priority progression stoppers
