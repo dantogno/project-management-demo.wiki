@@ -6,7 +6,9 @@ Unfortunately, every project has bugs and the larger and more complex a project 
 
 In the heat of development, changes are made at a high clip. Any of these changes can introduce a new bug or reintroduce an old one. As a result, it makes sense to ignore many bugs until later in a release cycle when fewer changes are happening. 
 
-Some bugs are more important to fix and can't be ignored. As a result, when logging bugs developers might categorize their severity. Bugs that block development or block player progression are important to prioritize. Some bugs affect the clarity or usability of gameplay features and should also be addressed in order to more accurately evaluate features. Polish issues that don't affect the core gameplay are lower priority. Even retail games that have passed thorough QA processes will inevitably ship with a number of lower severity bugs. 
+Some bugs are more important to fix and can't be ignored. As a result, when logging bugs developers might categorize their severity. Bugs that block development or block player progression are important to prioritize. There are two types of progression stopping bugs. **Hard locks** are full on crashes where the game stops running. **Soft locks** are scenarios where the game is technically still running but there is no way for the player to continue playing. For example, falling out of the world with no way to respawn would be a soft lock.
+
+Some bugs affect the clarity or usability of gameplay features and should also be addressed in order to more accurately evaluate features. Polish issues that don't affect the core gameplay are lower priority. Even retail games that have passed thorough QA processes will inevitably ship with a number of lower severity bugs. 
 
 # Quality Assurance
 
