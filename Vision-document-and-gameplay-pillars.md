@@ -9,4 +9,5 @@ The vision document should be as succinct as possible while still clarifying the
 * Define the manifesto or raison d'être of the game (why are you making it? portfolio skills? creating an entertainment experience? make a statement about gun control?
 * Define the overview of the game. A [log line](https://en.wikipedia.org/wiki/Log_line) is a decent model for this, but remember to focus on the game / interactive experience and not the story (as you might in other media such as film or TV).
 * Define gameplay pillars. These are the main game mechanics necessary for the core experience. There should be as few of these as possible and they should constitute only the absolute essence of the game. These should clearly connect back to the log line and manifesto.
+* Where appropriate, include concept / mood pieces and links to video references at the correct time stamps to help understand specific mechanics and art direction.
 
