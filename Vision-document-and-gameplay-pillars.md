@@ -1,8 +1,7 @@
 The first step in game development for me is to come up with a vision for a game. There are a lot of ways to label this, but they all serve the same purpose of initially defining what you're creating:
 * Vision document
 * Pitch
-* Artist's statement
-* Manifesto
+* Artist's statement / Manifesto
 
 The initial vision should not total or set in stone. With an agile methodology, we accept that we are only guessing about what might be fun for now, and that as we build a tangible experience, we will learn more clearly what is or isn't fun. I'm making an assumption that you're chasing fun here, but honestly that is something that should be defined in the vision document and not assumed. Maybe you have some alternative artistic objective.
 
